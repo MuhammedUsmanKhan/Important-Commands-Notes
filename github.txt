@@ -1,0 +1,25 @@
+
+==============> Below is the workflow in colloboration <====================  
+
+==> rename a local branch and make it same as remote branch for pushing code - (git branch -m master main)
+
+==> creates a branch named "feature/my-change" and switch to that branch - (git checkout -b feature/my-change)
+
+==> push code to branch named "feature/my-change" - (git push origin feature/my-change)
+
+==> fetches the latest remote changes and puts your local commits on top of them,
+    avoiding messy merge commits - (git pull --rebase)
+
+==> delete the local branch when it work of merge is done - (git branch -d feature/my-feature) # local delete
+
+==> delete the remote branch when it work of merge is done - (git push origin --delete feature/my-feature)  # remote delete
+
+==> This saves all current uncommitted work - (git stash)
+
+==> if you want your previous changes back on top of the latest code - (git stash pop)
+
+==> If you no longer need the local changes - (git stash drop)
+
+==> pull the merged PR and latest code - (git pull origin main)
+
+==> making a link between local branch and global - (git branch --set-upstream-to=origin/main main)
